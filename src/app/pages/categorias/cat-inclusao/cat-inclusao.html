@@ -1,0 +1,24 @@
+<app-navbar></app-navbar>
+<h2>Nova Categoria</h2>
+
+<div class="formulario">
+  <label>Nome</label>
+
+  <input type="text" [(ngModel)]="categoria.name" (input)="alterado = true" />
+
+  <label>Imagem (URL)</label>
+
+  <input type="text" [(ngModel)]="categoria.image" (input)="alterado = true" />
+
+  <div class="preview">
+    @if (categoria.image) {
+      <img [src]="categoria.image" alt="Pré-visualização" />
+    }
+  </div>
+
+  <div class="botoes">
+    <button class="salvar" (click)="salvar()">Salvar</button>
+
+    <button class="cancelar" (click)="cancelar()">Cancelar</button>
+  </div>
+</div>

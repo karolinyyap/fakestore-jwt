@@ -1,0 +1,25 @@
+<app-navbar></app-navbar>
+<h2>Editar Produto</h2>
+
+<div class="formulario">
+  <label>Nome</label>
+  <input type="text" [(ngModel)]="produto.title" (input)="alterado = true" />
+
+  <label>Preço</label>
+  <input type="number" [(ngModel)]="produto.price" (input)="alterado = true" />
+
+  <label>Descrição</label>
+  <textarea rows="5" [(ngModel)]="produto.description" (input)="alterado = true"> </textarea>
+
+  <label>Categoria</label>
+  <input type="text" [(ngModel)]="produto.category.name" (input)="alterado = true" />
+
+  <label>Imagem</label>
+  <input type="text" [(ngModel)]="produto.images[0]" (input)="alterado = true" />
+
+  <div class="botoes">
+    <button class="salvar" (click)="salvar()">Salvar</button>
+
+    <button class="cancelar" (click)="cancelar()">Cancelar</button>
+  </div>
+</div>

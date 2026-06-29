@@ -1,1 +1,14 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --off-white: #f5f4ef;
+  --green-dark: #1a3c2e;
+  --green-mid: #2d6a4f;
+  --green-light: #d8ede3;
+  --green-muted: #6b9e82;
+  --ink: #1a3c2e;
+  --ink-soft: #4a7060;
+}
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}

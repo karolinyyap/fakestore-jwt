@@ -1,0 +1,131 @@
+.container {
+  padding: 48px;
+  background: #f5f4ef;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #1a3c2e;
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: 32px;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  text-align: center;
+  margin-bottom: 36px;
+  color: #4a7060;
+  font-size: 15px;
+}
+
+.atalhos {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.atalhos button {
+  padding: 10px 24px;
+  border: 1.5px solid #2d6a4f;
+  border-radius: 999px;
+  background: transparent;
+  color: #2d6a4f;
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.atalhos button:hover {
+  background: #2d6a4f;
+  color: #f5f4ef;
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.25);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #c8ddd4;
+  border-radius: 14px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(26, 60, 46, 0.05);
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.15s ease;
+}
+
+.card:hover {
+  box-shadow: 0 6px 20px rgba(26, 60, 46, 0.1);
+  transform: translateY(-2px);
+}
+
+.card h2 {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 34px;
+  font-weight: 700;
+  color: #2d6a4f;
+  margin: 12px 0 4px;
+  letter-spacing: -0.02em;
+}
+
+.conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.painel {
+  background: #fff;
+  border: 1px solid #c8ddd4;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(26, 60, 46, 0.05);
+}
+
+.painel h2 {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #1a3c2e;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid #d8ede3;
+}
+
+.painel li {
+  color: #4a7060;
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.5;
+  list-style: none;
+  padding-left: 16px;
+  position: relative;
+}
+
+.painel li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #6b9e82;
+}

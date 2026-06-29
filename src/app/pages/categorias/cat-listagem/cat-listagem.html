@@ -1,0 +1,45 @@
+<app-navbar></app-navbar>
+<div class="cabecalho">
+  <h2>Categorias</h2>
+
+  <button (click)="incluir()">Nova Categoria</button>
+</div>
+
+<div class="pesquisa">
+  <input
+    type="text"
+    placeholder="Pesquisar categoria..."
+    [(ngModel)]="filtro"
+    (input)="filtrar()"
+  />
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Imagem</th>
+      <th>Nome</th>
+      <th>Ações</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (categoria of categoriasFiltradas; track categoria.id) {
+      <tr>
+        <td>
+          <img [src]="categoria.image" width="70" />
+        </td>
+
+        <td>
+          {{ categoria.name }}
+        </td>
+
+        <td>
+          <button class="editar" (click)="editar(categoria.id)">Editar</button>
+
+          <button class="excluir" (click)="excluir(categoria.id)">Excluir</button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

@@ -1,0 +1,44 @@
+<app-navbar></app-navbar>
+<div class="cabecalho">
+  <h2>Produtos</h2>
+
+  <button (click)="incluir()">Novo Produto</button>
+</div>
+
+<div class="pesquisa">
+  <input type="text" placeholder="Pesquisar produto..." [(ngModel)]="filtro" (input)="filtrar()" />
+</div>
+
+<table>
+  <thead>
+    <tr>
+      <th>Imagem</th>
+      <th>Nome</th>
+      <th>Preço</th>
+      <th>Categoria</th>
+      <th>Ações</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (produto of produtosFiltrados; track produto.id) {
+      <tr>
+        <td>
+          <img [src]="produto.images[0]" width="70" />
+        </td>
+        <td>
+          {{ produto.title }}
+        </td>
+        <td>R$ {{ produto.price }}</td>
+        <td>
+          {{ produto.category.name }}
+        </td>
+
+        <td>
+          <button class="editar" (click)="editar(produto.id)">Editar</button>
+          <button class="excluir" (click)="excluir(produto.id)">Excluir</button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

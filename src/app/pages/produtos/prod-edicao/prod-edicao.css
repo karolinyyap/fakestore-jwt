@@ -1,0 +1,104 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f5f4ef;
+}
+
+h2 {
+  margin: 40px 48px 24px;
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  color: #1a3c2e;
+}
+
+.formulario {
+  width: 500px;
+  margin: 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+label {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #4a7060;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+input,
+textarea {
+  padding: 10px 14px;
+  border: 1.5px solid #c8ddd4;
+  border-radius: 10px;
+  font-size: 14.5px;
+  font-family: 'Inter', sans-serif;
+  color: #1a3c2e;
+  background: #f9f8f4;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #2d6a4f;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.12);
+}
+
+textarea {
+  resize: none;
+  line-height: 1.6;
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.botoes button {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.salvar {
+  background: #2d6a4f;
+  color: #f5f4ef;
+  box-shadow: 0 1px 4px rgba(45, 106, 79, 0.28);
+}
+
+.salvar:hover {
+  background: #1a3c2e;
+  box-shadow: 0 4px 12px rgba(45, 106, 79, 0.35);
+}
+
+.cancelar {
+  background: #d8ede3;
+  color: #1a3c2e;
+}
+
+.cancelar:hover {
+  background: #c4dfd3;
+}
+
+.botoes button:active {
+  transform: scale(0.97);
+}
